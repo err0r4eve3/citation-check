@@ -1,0 +1,25 @@
+{
+  "judge": "独立核对员",
+  "model": "GPT-5 Codex",
+  "family": "gpt",
+  "claims": {
+    "C07": {"verdict": "entailed", "why": "摘录直接给出所测问题的默认设置 α=0.001、β1=0.9 和 β2=0.999。"},
+    "C09": {"verdict": "entailed", "why": "摘录明确说推荐 Adam 的学习率为 0.01。"},
+    "C11": {"verdict": "entailed", "why": "摘录明确给出 Elo 每篇论文使用 12.5 次调用。"},
+    "C08": {"verdict": "entailed", "why": "摘录给出 Algorithm 2 的默认设置 α=0.002，与断言的 AdaMax 学习率一致。"},
+    "C06": {"verdict": "entailed", "why": "摘录明确将 Direct 的 97% 预测对应到 6–8 分，并给出 groundtruth 标准差 2.16。"},
+    "C04": {"verdict": "contradicted", "why": "摘录明确说增加到五次并取均值会使 ρ 从 0.396 升至 0.482，直接否定了不能改善排序的表述。"},
+    "C01": {"verdict": "entailed", "why": "摘录逐项给出三次运行、ICC(2,1)=0.417 以及 Koo 和 Li 的 poor 档。"},
+    "C05": {"verdict": "entailed", "why": "摘录直接说 97% 的全部预测落在 6 到 8 分之间。"},
+    "C02": {"verdict": "entailed", "why": "摘录直接给出五次调用并取均值后 ρ 从 0.396 升至 0.482。"},
+    "C10": {"verdict": "entailed", "why": "摘录明确说这些范式在总体规模上没有进行算力匹配。"},
+    "C03": {"verdict": "partial", "why": "摘录支持五次调用、取均值以及从 0.396 提升，但终值是 0.482 而不是 0.582。"}
+  },
+  "conflicts": [
+    {
+      "topic": "adam_lr",
+      "claim_ids": ["C07", "C09"],
+      "why": "两条断言对 Adam 给出不同推荐学习率（0.001 与 0.01），且 C07 限定为所测问题；摘录没有提供可协调这两个数值的共同适用条件。"
+    }
+  ]
+}

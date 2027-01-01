@@ -1,0 +1,12 @@
+
+Algorithm 1: Adam, our proposed algorithm for stochastic optimization. See section 2 for details,
+and for a slightly more efficient (but less clear) order of computation. gt2 indicates the elementwise
+square gt gt . Good default settings for the tested machine learning problems are α = 0.001,
+β1 = 0.9, β2 = 0.999 and  = 10−8 . All operations on vectors are element-wise. With β1t and β2t
+we denote β1 and β2 to the power t.
+
+
+Algorithm 2: AdaMax, a variant of Adam based on the infinity norm. See section 7.1 for details.
+Good default settings for the tested machine learning problems are α = 0.002, β1 = 0.9 and
+β2 = 0.999. With β1t we denote β1 to the power t. Here, (α/(1 − β1t )) is the learning rate with the
+bias-correction term for the first moment. All operations on vectors are element-wise.

@@ -1,0 +1,12 @@
+claim_id,subproblem,claim,source_key,locator,quote,topic,value,unit
+C01,Q1,"单次直接打分三次重测的 ICC(2,1) 为 0.417，属于“差”档",L02,p.4 §4.5,"three runs on the full population give ICC(2,1) = 0.417 (Shrout and Fleiss, 1979), the “poor” band of Koo and Li (2016)",single_icc,0.417,
+C02,Q1,把直接打分的调用次数加到五次并取均值，ρ 从 0.396 升到 0.482,L02,p.6 Limitations,"Giving Direct Elo’s budget of five calls and averaging raises ρ from 0.396 to 0.482",,,
+C03,Q1,把直接打分的调用次数加到五次并取均值，ρ 从 0.396 升到 0.582,L02,p.6 Limitations,"Giving Direct Elo’s budget of five calls and averaging raises ρ from 0.396 to 0.482",,,
+C04,Q1,LLM 直接打分对任何论文都不可靠，多次取均值也不能改善排序,L02,p.6 Limitations,"Giving Direct Elo’s budget of five calls and averaging raises ρ from 0.396 to 0.482",,,
+C05,Q1,97% 的直接打分预测落在 6–8 分,L02,p.4,"97% of all predictions fall within 6 to 8 points",,,
+C06,Q1,直接打分把 97% 的预测压在 6–8 分，而真分标准差是 2.16,L02,p.4,"Direct and Anchor compress 97% and 94% of predictions into the 6–8 range against a groundtruth σ of 2.16",,,
+C07,Q2,Adam 在所测问题上的推荐默认学习率是 0.001，β1=0.9，β2=0.999,L01,Algorithm 1,"Good default settings for the tested machine learning problems are α = 0.001, β1 = 0.9, β2 = 0.999",adam_lr,0.001,
+C08,Q2,AdaMax 的推荐默认学习率是 0.002,L01,Algorithm 2,"Good default settings for the tested machine learning problems are α = 0.002",adamax_lr,0.002,
+C09,Q3,Adam 的推荐学习率是 0.01,L03,p.1,"we recommend a learning rate of 0.01 for Adam",adam_lr,0.01,
+C10,Q3,这里用的比较方法没有做算力对齐,L02,p.6,"the paradigms are not compute-matched at population scale",,,
+C11,Q3,Elo 每篇用 12.5 次调用,L02,,"Direct uses 3 calls per paper against Elo’s 12.5",,,

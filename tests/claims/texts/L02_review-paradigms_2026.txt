@@ -1,0 +1,22 @@
+Rating follows at ρ = 0.388; all three outperform
+Swiss (p < 0.001), whose correlation is not significant, so its ranking may not reliably reflect quality. The families differ mainly in where they place
+scores: Direct and Anchor compress 97% and 94%
+of predictions into the 6–8 range against a groundtruth σ of 2.16, whereas the comparative paradigms
+spread wider, partly through the min–max mapping
+(Appendices G and H give per-paradigm figures
+
+type: the comparative methods range from +0.04 to
++0.67, the absolute ones from +1.98 to +2.78, and
+Wilcoxon tests put Elo’s absolute prediction errors
+below every other paradigm (all p < 0.01; Appendix D). A single Direct rating also carries substantial decoding noise: three runs on the full population give ICC(2,1) = 0.417 (Shrout and Fleiss,
+1979), the “poor” band of Koo and Li (2016), so
+single-shot Direct correlations are a lower bound
+(Appendix E). Comparative paradigms cannot be
+
+in Section 4.5 should be read as the primary comparison. Second, the paradigms are not computematched at population scale: Direct uses 3 calls
+per paper against Elo’s 12.5. On the 232-paper set
+we ran the control (Appendix E). Giving Direct
+Elo’s budget of five calls and averaging raises ρ
+from 0.396 to 0.482, above Elo’s 0.410, and leaves
+base-rate-matched κ at 0.296 against Elo’s 0.225
+at its own base-rate-matched cut, so at equal compute Direct leads on both. The population-scale

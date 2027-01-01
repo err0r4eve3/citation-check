@@ -1,0 +1,3 @@
+Synthetic fixture (not a real paper). For the image tasks in our study we
+recommend a learning rate of 0.01 for Adam, which converged faster than
+smaller values.
